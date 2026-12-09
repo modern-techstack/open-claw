@@ -1,3 +1,19 @@
 # Open Claw
 
+> Create your own Agentic Software Engineering tool
 
+The code in this repository is free and open source. You can clone it and have every file you need, except the know-how of how to make use of it. If you already have that know-how, you probably don't need this repository. This is the companion codebase to [*Open Claw*](https://modern-publishing.pro/books/open-claw/) by Chris Dorward (Modern Publishing), which provides that know-how for £25 at https://modern-publishing.pro/books/open-claw/. Both the software and the manuscript are developed in lockstep so the Git history verifies that the pattern and its documentation grew together from commit one.
+
+## Current Repository Layout
+
+- `government-standard/`: Clean copy of the [Government Standard](https://github.com/modern-techstack/government-standard) v1.1.0 engineering constitution, verification harness, and audit skills (latest files only, installed as the first act in this greenfield repository).
+- `AGENTS.md` → `government-standard/AGENTS.md`: Canonical repository instructions discovered by OpenClaw, Google Antigravity, and compatible agent runtimes.
+- `GEMINI.md` → `government-standard/GEMINI.md`: Gemini CLI discovery adapter loading `@./AGENTS.md`.
+- `CLAUDE.md` → `government-standard/CLAUDE.md`: Claude Code discovery adapter pointing to `AGENTS.md`.
+- `.agents/skills/government-standard-audit` → `../../government-standard/.agents/skills/government-standard-audit`: Workspace skill symlink so agents auto-discover the conformance audit playbook without duplicating files.
+
+## Design Principles Established So Far
+
+1. **Install the constitution first**: Place `government-standard/` at the repository root before writing application code or runtime adapters.
+2. **One canonical source, thin adapters**: Point runtime-specific entry files (`AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, `.agents/skills/`) to `government-standard/` via relative symlinks rather than copying rules across tools.
+3. **Verifiable Git history**: Keep the software implementation and book development traceable in version control.
