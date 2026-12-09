@@ -1,8 +1,8 @@
 # Open Claw
 
-> One Engineering Constitution Across Multiple Agent Runtimes
+> Create your own Agentic Software Engineering tool
 
-This repository is the live software implementation built alongside the book *Open Claw* by Chris Dorward (Modern Publishing). Both the codebase and the manuscript are developed in lockstep so the Git history verifies that the engineering pattern and its documentation grew together from commit one.
+The code in this repository is free and open source. You can clone it and have every file you need, except the know-how of how to make use of it. If you already have that know-how, you probably don't need this repository. This is the companion codebase to [*Open Claw*](https://modern-publishing.pro/books/open-claw/) by Chris Dorward (Modern Publishing), which provides that know-how for £25 at https://modern-publishing.pro/books/open-claw/. Both the software and the manuscript are developed in lockstep so the Git history verifies that the pattern and its documentation grew together from commit one.
 
 ## Current Repository Layout
 

@@ -1,0 +1,7 @@
+{
+  "name": "@modern-techstack/open-claw",
+  "version": "0.1.1",
+  "description": "Create your own Agentic Software Engineering tool: companion codebase to Open Claw by Chris Dorward",
+  "private": true,
+  "license": "MIT"
+}
