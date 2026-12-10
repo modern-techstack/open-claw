@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "description": "Declarative permission-tier reference for Wolfpack Engineering Operator. Enforcement must be configured in OpenClaw exec-policy and approvals.",
+  "levels": {
+    "level1_read_only": {
+      "approval": "automatic_within_workspace",
+      "capabilities": [
+        "project-discovery",
+        "codebase-investigation",
+        "git-inspector",
+        "docker-inspector",
+        "log-analysis"
+      ],
+      "examples": ["rg", "git status", "git diff", "git log", "docker ps", "docker logs"]
+    },
+    "level2_non_destructive": {
+      "approval": "controlled_tools",
+      "capabilities": [
+        "ide-navigation",
+        "change-verification"
+      ],
+      "examples": ["code --goto", "npm test", "npm run lint", "tsc --noEmit", "make verify"]
+    },
+    "level3_state_changing": {
+      "approval": "explicit_developer_approval",
+      "examples": [
+        "modify_source_files",
+        "npm install",
+        "docker compose up",
+        "docker restart",
+        "git checkout -b"
+      ]
+    },
+    "level4_high_impact": {
+      "approval": "explicit_confirmation_and_safeguards",
+      "examples": [
+        "delete_files",
+        "git reset --hard",
+        "git push --force",
+        "docker volume rm",
+        "deploy_production"
+      ]
+    }
+  }
+}
