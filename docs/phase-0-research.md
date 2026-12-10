@@ -1,6 +1,10 @@
-# Phase 0: Research and Technical Decisions
+# <img src="../assets/icon.png" alt="Open Claw" width="28" align="absmiddle" /> Phase 0: Research and Technical Decisions
 
 This document records the Phase 0 feasibility findings and architectural recommendations for the **Wolfpack Engineering Operator**, mapped against the local macOS development environment and `government-standard/` v1.1.0.
+
+> **Companion Book**: Learn how these decisions are implemented step-by-step in [*Open Claw: Create your own Agentic Software Engineering tool*](https://modern-publishing.pro/books/open-claw/) by Chris Dorward (£25 at [modern-publishing.pro/books/open-claw](https://modern-publishing.pro/books/open-claw/)).
+
+[![Open Claw — Create your own Agentic Software Engineering tool](../assets/open-graph.png)](https://modern-publishing.pro/books/open-claw/)
 
 ## Observed Local Toolchain
 

@@ -1,8 +1,12 @@
-# Wolfpack Engineering Operator
+# <img src="../assets/icon.png" alt="Open Claw" width="28" align="absmiddle" /> Wolfpack Engineering Operator
 
 ## A precision engineering assistant powered by OpenClaw
 
 **Project outline and technical architecture**
+
+[![Open Claw — Create your own Agentic Software Engineering tool](../assets/open-graph.png)](https://modern-publishing.pro/books/open-claw/)
+
+> **Companion Book**: This architecture is explained in full in [*Open Claw: Create your own Agentic Software Engineering tool*](https://modern-publishing.pro/books/open-claw/) by Chris Dorward (£25 at [modern-publishing.pro/books/open-claw](https://modern-publishing.pro/books/open-claw/)).
 
 ## 1. Vision and purpose
 
