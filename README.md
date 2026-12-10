@@ -1,8 +1,25 @@
-# Open Claw
+# <img src="assets/icon.png" alt="Open Claw" width="32" align="absmiddle" /> Open Claw
 
 > Create your own Agentic Software Engineering tool
 
-The code in this repository is free and open source. You can clone it and have every file you need, except the know-how of how to make use of it. If you already have that know-how, you probably don't need this repository. This is the companion codebase to [*Open Claw*](https://modern-publishing.pro/books/open-claw/) by Chris Dorward (Modern Publishing), which provides that know-how for £25 at https://modern-publishing.pro/books/open-claw/. Both the software and the manuscript are developed in lockstep so the Git history verifies that the pattern and its documentation grew together from commit one.
+[![Open Claw — Create your own Agentic Software Engineering tool](assets/open-graph.png)](https://modern-publishing.pro/books/open-claw/)
+
+The code in this repository is free and open source. You can clone it and have every file you need, except the know-how of how to make use of it. If you already have that know-how, you probably don't need this repository. This is the companion codebase to [*Open Claw*](https://modern-publishing.pro/books/open-claw/) by Chris Dorward (Modern Publishing), which provides that know-how for £25 at **[modern-publishing.pro/books/open-claw](https://modern-publishing.pro/books/open-claw/)**. Both the software and the manuscript are developed in lockstep so the Git history verifies that the pattern and its documentation grew together from commit one.
+
+## Get the Book
+
+<a href="https://modern-publishing.pro/books/open-claw/">
+  <img src="assets/Cover.jpg" alt="Open Claw book cover — Create your own Agentic Software Engineering tool by Chris Dorward" width="240" align="right" />
+</a>
+
+- **Title**: *Open Claw: Create your own Agentic Software Engineering tool*
+- **Author**: Chris Dorward (Modern Publishing, 1st Edition)
+- **Price**: £25
+- **Buy now**: **[https://modern-publishing.pro/books/open-claw/](https://modern-publishing.pro/books/open-claw/)**
+
+Read the book to learn the architecture, operational guardrails, and engineering workflows behind every skill and adapter in this repository.
+
+<br clear="right" />
 
 ## Current Repository Layout
 
