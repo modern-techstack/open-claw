@@ -10,7 +10,11 @@ The code in this repository is free and open source. You can clone it and have e
 - `AGENTS.md` → `government-standard/AGENTS.md`: Canonical repository instructions discovered by OpenClaw, Google Antigravity, and compatible agent runtimes.
 - `GEMINI.md` → `government-standard/GEMINI.md`: Gemini CLI discovery adapter loading `@./AGENTS.md`.
 - `CLAUDE.md` → `government-standard/CLAUDE.md`: Claude Code discovery adapter pointing to `AGENTS.md`.
-- `.agents/skills/government-standard-audit` → `../../government-standard/.agents/skills/government-standard-audit`: Workspace skill symlink so agents auto-discover the conformance audit playbook without duplicating files.
+- `.agents/skills/`: Workspace skill symlinks (`government-standard-audit` and Wolfpack engineering skills) so agents auto-discover playbooks without duplicating files.
+- `docs/architecture.md`: Full project outline and technical architecture for the Wolfpack Engineering Operator.
+- `docs/phase-0-research.md`: Phase 0 feasibility findings and technical decision log for OpenClaw, tooling, and permissions.
+- `skills/`: Canonical Wolfpack engineering skills (`project-discovery`, `codebase-investigation`, `ide-navigation`, `docker-inspector`, etc.).
+- `adapters/openclaw/`: Thin OpenClaw workspace adapters (`SOUL.md`, `USER.md`, `MEMORY.md`, and permission-level policy).
 
 ## Design Principles Established So Far
 
